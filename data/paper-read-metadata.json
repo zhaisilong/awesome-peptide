@@ -23,6 +23,21 @@
       "retrieved_at": "2026-10-03T10:48:09+00:00",
       "source": "https://api.crossref.org/works/10.1016/j.celbio.2025.100183"
     },
+    "10.1016/j.cell.2026.01.003": {
+      "metadata": {
+        "abstract": "",
+        "authors": "Xingang Peng, Ruihan Guo, Fenglin Guo, Ziyi Wang, Jiayu Sun, Jiaqi Guan, Yinjun Jia, Yan Xu, Yanwen Huang, Muhan Zhang, Jian Peng, Xinquan Wang, Chuanhui Han, Zihua Wang and Jianzhu Ma",
+        "publications": "[Cell](https://doi.org/10.1016/j.cell.2026.01.003)",
+        "publish_date": "2026-2-18",
+        "title": "Unified modeling of 3D molecular generation via atomic interactions with PocketXMol"
+      },
+      "retrieved_at": "2026-12-31T04:31:30+00:00",
+      "source": "https://api.crossref.org/works/10.1016/j.cell.2026.01.003",
+      "verified_publish_date": {
+        "date": "2026-2-18",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41713417/"
+      }
+    },
     "10.1021/acs.accounts.0c00594": {
       "metadata": {
         "abstract": "",

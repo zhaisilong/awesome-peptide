@@ -20,7 +20,7 @@ Updates are curated on demand with help from Codex agents, primarily from our ow
 5. CSV Downloads: [curated papers](data/paper.csv), [paper-read papers](data/paper-read.csv), and the [historical preprint archive](data/paper-archive.csv).
 6. Automation: Use [Liquid](https://liquid.readthedocs.io/en/latest/) templates to generate Markdown from `CSV`, making it easy to build your own paper repository. >>> [[Details](CONTRIBUTING.md)]
 
-📅 _Papers from the last six months, updated on 2026-10-12:_
+📅 _Papers from the last six months, updated on 2026-12-31:_
 
 **A proximity-driven and regioselective peptide bicyclization (PReP-Bicyc) approach for phage display libraries**<br>
 Guoqing Jin, Yifan Shi, Shihui Fan, Lai Hoang Son Le, Wenyue Cao, Thuzar Hla Shwe, Zihan Anna Zhang, Demonta D. Coleman, Satyanarayana Nyalata, Joshua Trae Hampton and Wenshe Ray Liu<br>
@@ -206,32 +206,6 @@ Maximilian Schuler, Ayan Chatterjee, David Y W Ng, Tanja Weil<br>
 <p>Reviews stimulus-responsive and chemically fuelled peptide assemblies, and strategies for integrating dynamic assembly with biological environments.</p>
 </details>
 
-**HFGuidedDesign: de novo design of cyclic peptide binders via structure-guided discrete diffusion**<br>
-Haomeng Hu, Renjie Zhu, Ning Zhu, Chengyun Zhang, Tianfeng Shang, Chongyang Li, Jingjing Guo, Xudong Wang, Hongliang Duan<br>
-[**2026**-6-30] >> [Chem Sci](https://doi.org/10.1039/d6sc02631a) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42441251/) • Diffusion/Cyclic/[AF](https://deepmind.google/technologies/alphafold/)/[Hongliang Duan](https://www.mpu.edu.mo/esca/en/duanhongliang.php)
-
-<details>
-<summary>🔎 Abstract</summary>
-<p>Combines discrete sequence diffusion with HighFold structural guidance for target-specific cyclic peptide binder design.</p>
-</details>
-
-**Structure, Interactions, and Assembly of Membrane-Active Antimicrobial Polypeptides**<br>
-Tzong-Hsien Lee, Patrick Charchar, Marc-Antoine Sani, Dang-Huy Le, Tu C. Le, Irene Yarovsky, Frances Separovic and Marie-Isabel Aguilar<br>
-[**2026**-5-21] >> [Chem. Rev.](https://doi.org/10.1021/acs.chemrev.5c00994) • high • [paper-read](https://paper.molastra.org/reviews/2026/amp_chemical_reviews_A/) • AMPs
-
-**PEP-EDIT: a web server for the 3D generation and interactive editing of complex peptides**<br>
-Nicolas Chevrollier, Alexis Dougha, Celine Ye, Dirk Stratmann, Gautier Moroy, Julien Rey, Samuel Murail and Pierre Tufféry<br>
-[**2026**-5-14] >> [Nucleic Acids Research](https://doi.org/10.1093/nar/gkag455) • [paper-read](https://paper.molastra.org/webserver/2026/PEP_EDIT/)
-
-<details>
-<summary>🔎 Abstract</summary>
-<p>In recent years, the development of peptide drugs has seen significant growth. These molecules often go beyond simple linear chains composed of the standard 20 amino acids. Peptide drugs frequently incorporate non-standard amino acids, non-amino components, and can exhibit mono- or multicyclic structures, branching, and other complex topologies. Consequently, there is a growing need for accessible tools that allow researchers to easily generate and modify 1D, 2D, and 3D representations of these complex peptides, serving as a starting point for further optimization. PEP-EDIT was created to meet this need. It offers a user-friendly, interactive web interface for generating complex peptide representations from 1D BILN (Boehringer Ingelheim Line Notation) sequences, using a customizable monomer library. Building on the pyPept library, PEP-EDIT enhances its functionality with options such as pH-dependent protonation and simplified specification of conformational constraints. The platform leverages interactive 2D and 3D visualizations to guide peptide design, offers intuitive management of monomers and 3D models, and includes collaborative and interactive visualization tools. PEP-EDIT is available at https://pep-edit.rpbs.univ-paris-diderot.fr. This website is free and open to all users and there is no login requirement.</p>
-</details>
-
-**Reusability report: Meta-learning for antigen-specific T cell receptor binder identification**<br>
-Fei He, Xianyu Wang and Dong Xu<br>
-[**2026**-5-6] >> [Nat Mach Intell](https://doi.org/10.1038/s42256-026-01236-6) • [GitHub](https://github.com/coffee19850519/PanPep_Reusability) • [paper-read](https://paper.molastra.org/journal/2026/202605/PanPep/)
-
 📌 _Papers pinned:_
 
 **Quantitative and interface-aware prediction of peptide–protein interactions by VITAL**<br>
@@ -256,9 +230,9 @@ Yinuo Zhang, Sophia Tang, Tong Chen, Elizabeth Mahood, Sophia Vincoff, Pranam Ch
 <p>PeptiVerse supports therapeutic peptide property evaluation from amino acid sequences or chemically modified peptide SMILES using pretrained representations and task-specific predictors.</p>
 </details>
 
-**BindCraft: one-shot design of functional protein binders**<br>
+**One-shot design of functional protein binders with BindCraft**<br>
 Martin Pacesa, Lennart Nickel, ..., Sergey Ovchinnikov, Bruno E. Correia<br>
-[**2025**-8-27] >> [Nature](https://doi.org/10.1038/s41586-025-09429-6) • high • [GitHub](https://github.com/martinpacesa/BindCraft) • [公众号](https://mp.weixin.qq.com/s/U4akBYhlFbOhHfJl2R2blg) / [paper-read](https://paper.molastra.org/journal/2025/202508/bindcraft/)
+[**2025**-8-27] >> [Nature](https://doi.org/10.1038/s41586-025-09429-6) • high • [GitHub](https://github.com/martinpacesa/BindCraft) • [公众号](https://mp.weixin.qq.com/s/U4akBYhlFbOhHfJl2R2blg) / [paper-read](https://paper.molastra.org/journal/2025/202508/bindcraft/) • [AF](https://deepmind.google/technologies/alphafold/)
 
 <details>
 <summary>🔎 Abstract</summary>
@@ -273,13 +247,13 @@ Leo Tianlai Chen, Zachary Quinn, Madeleine Dumas, Christina Peng, Lauren Hong, M
 Stephen A. Rettie, David Juergens, Victor Adebomi, Yensi Flores Bueso, Qinqin Zhao, Alexandria N. Leveille, Andi Liu, Asim K. Bera, Joana A. Wilms, Alina Üffing, Alex Kang, Evans Brackenbrough, Mila Lamb, Stacey R. Gerben, Analisa Murray, Paul M. Levine, Maika Schneider, Vibha Vasireddy, Sergey Ovchinnikov, Oliver H. Weiergräber, Dieter Willbold, Joshua A. Kritzer, Joseph D. Mougous, David Baker, Frank DiMaio and Gaurav Bhardwaj<br>
 [**2025**-6-20] >> [Nature Chemical Biology](https://doi.org/10.1038/s41589-025-01929-w) • high • [Preprint](https://doi.org/10.1101/2024.11.18.622547) [Publication record](https://pubmed.ncbi.nlm.nih.gov/40542165/) • [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion)/[David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)/[Gaurav Bhardwaj](https://scholar.google.com/citations?user=AJSn9j0AAAAJ)/Cyclic
 
-**Discovery of antimicrobial peptides with notable antibacterial potency by an LLM-based foundation model**<br>
-Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang<br>
-[**2025**-3-7] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
-
-**PepINVENT: Generative peptide design beyond the natural amino acids**<br>
+**PepINVENT: generative peptide design beyond natural amino acids**<br>
 Gökçe Geylan, Jon Paul Janet, Alessandro Tibo, Jiazhen He, Atanas Patronov, Mikhail Kabeshov, Florian David, Werngard Czechtizky, Ola Engkvist, Leonardo De Maria<br>
-[**2025**] >> [Chem. Sci.](https://doi.org/10.1039/d4sc07642g) • [GitHub](https://github.com/MolecularAI/PepINVENT/) • [paper-read](https://paper.molastra.org/journal/2025/202509/pepinvent/) • RL/[Molecular AI](https://github.com/molecularai)/AstraZeneca/Noncanonical
+[**2025**-4-16] >> [Chem. Sci.](https://doi.org/10.1039/d4sc07642g) • [GitHub](https://github.com/MolecularAI/PepINVENT/) • [paper-read](https://paper.molastra.org/journal/2025/202509/pepinvent/) • RL/[Molecular AI](https://github.com/molecularai)/AstraZeneca/Noncanonical
+
+**Discovery of antimicrobial peptides with notable antibacterial potency by an LLM-based foundation model**<br>
+Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang, Zhenxing Wu, Xingcai Zhang, Jiameng Yu, Xujun Zhang, Tianyue Wang, Lirong Wen, Guangning Yan, Yafeng Deng, Hui Shi, Chang-Yu Hsieh, Zhihui Jiang and Tingjun Hou<br>
+[**2025**-3-7] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
 
 **Hotspot-Driven Peptide Design via Multi-Fragment Autoregressive Extension**<br>
 Jiahan Li, Tong Chen, Shitong Luo, Chaoran Cheng, Jiaqi Guan, Ruihan Guo, Sheng Wang, Ge Liu, Jian Peng, Jianzhu Ma<br>
@@ -287,7 +261,7 @@ Jiahan Li, Tong Chen, Shitong Luo, Chaoran Cheng, Jiaqi Guan, Ruihan Guo, Sheng 
 
 **Target-Specific De Novo Peptide Binder Design with DiffPepBuilder**<br>
 Fanhao Wang, Yuzhe Wang, Laiyi Feng, Changsheng Zhang, and Luhua Lai<br>
-[**2024**-9-4] >> [JCIM](https://doi.org/10.1021/acs.jcim.4c00975) • high • [GitHub](https://github.com/YuzheWangPKU/DiffPepBuilder) • Diffusion/[Luhua Lai](https://scholar.google.com/citations?hl=en&user=8NJFCTYAAAAJ)/[ColabDesign](https://github.com/sokrypton/ColabDesign)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)/MD
+[**2024**-9-12] >> [JCIM](https://doi.org/10.1021/acs.jcim.4c00975) • high • [GitHub](https://github.com/YuzheWangPKU/DiffPepBuilder) • Diffusion/[Luhua Lai](https://scholar.google.com/citations?hl=en&user=8NJFCTYAAAAJ)/[ColabDesign](https://github.com/sokrypton/ColabDesign)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)/MD
 
 <details>
 <summary>🔎 Abstract</summary>
@@ -296,7 +270,7 @@ Fanhao Wang, Yuzhe Wang, Laiyi Feng, Changsheng Zhang, and Luhua Lai<br>
 
 **CycPeptMP: Enhancing Membrane Permeability Prediction of Cyclic Peptides with Multi-Level Molecular Features and Data Augmentation**<br>
 Jianan Li, Keisuke Yanagisawa, and Yutaka Akiyama<br>
-[**2024**-9-1] >> [BIB](https://doi.org/10.1093/bib/bbae417) • high • [CycPeptMPDB](http://cycpeptmpdb.com/) • [GitHub](https://github.com/akiyamalab/cycpeptmp) • Cyclic/[Akiyama Yutaka](https://scholar.google.com/citations?hl=en&user=eHAafMgAAAAJ)
+[**2024**-8-29] >> [BIB](https://doi.org/10.1093/bib/bbae417) • high • [CycPeptMPDB](http://cycpeptmpdb.com/) • [GitHub](https://github.com/akiyamalab/cycpeptmp) • Cyclic/[Akiyama Yutaka](https://scholar.google.com/citations?hl=en&user=eHAafMgAAAAJ)
 
 **Full-Atom Peptide Design Based on Multi-Modal Flow Matching**<br>
 Jiahan Li, Chaoran Cheng, Zuofan Wu, Ruihan Guo, Shitong Luo, Zhizhou Ren, Jian Peng, and Jianzhu Ma<br>
@@ -314,9 +288,9 @@ Xiangzhe Kong, Yinjun Jia, Wenbing Huang and Yang Liu<br>
 Nathaniel R. Bennett, Brian Coventry, ..., David Baker<br>
 [**2023**-5-6] >> [NC](https://doi.org/10.1038/s41467-023-38328-5) • high • [GitHub](https://github.com/nrbennet/dl_binder_design) • [RosettaCommons](https://www.rosettacommons.org)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)
 
-**Denovo design of modular peptide-binding proteins by superhelical matching**<br>
+**De novo design of modular peptide-binding proteins by superhelical matching**<br>
 Kejia Wu, Hua Bai, ..., Emmanuel Derivery, Daniel Adriano Silva, David Baker<br>
-[**2023**-3-5] >> [Nature](https://doi.org/10.1038/s41586-023-05909-9) • high • [data](https://files.ipd.uw.edu/pub/2023_modular_peptide_binding_proteins/all_data_modular_peptide_binding_proteins.tar.gz) • [GitHub](https://github.com/tjs23/prot_pep_scan) • [David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)
+[**2023**-4-5] >> [Nature](https://doi.org/10.1038/s41586-023-05909-9) • high • [data](https://files.ipd.uw.edu/pub/2023_modular_peptide_binding_proteins/all_data_modular_peptide_binding_proteins.tar.gz) • [GitHub](https://github.com/tjs23/prot_pep_scan) • [David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)
 
 <details>
 <summary>🔎 Abstract</summary>
@@ -329,11 +303,11 @@ WANG Fanhao, LAI Luhua, ZHANG Changsheng<br>
 
 **Design of Protein Segments and Peptides for Binding to Protein Targets**<br>
 Suchetana Gupta, Noora Azadvari, and Parisa Hosseinzadeh<br>
-[**2022**-1-1] >> [BioDesign Research](https://doi.org/10.34133/2022/9783197) • high
+[**2022**-4-15] >> [BioDesign Research](https://doi.org/10.34133/2022/9783197) • high
 
-**Anchor extension: a structure-guided approach to  design cyclic peptides targeting enzyme active sites**<br>
+**Anchor extension: a structure-guided approach to design cyclic peptides targeting enzyme active sites**<br>
 Parisa Hosseinzadeh, ..., David Baker<br>
-[**2021**-7-7] >> [NC](https://doi.org/10.1038/s41467-021-23609-8) • [Peptide_HDACBinders](https://github.com/ParisaH-Lab/publications.git) • [Tencent](https://cloud.tencent.com/developer/article/1880256) • Cyclic/[David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)/MD/Crystal
+[**2021**-6-7] >> [NC](https://doi.org/10.1038/s41467-021-23609-8) • [Peptide_HDACBinders](https://github.com/ParisaH-Lab/publications.git) • [Tencent](https://cloud.tencent.com/developer/article/1880256) • Cyclic/[David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)/MD/Crystal
 
 **Elucidating Solution Structures of Cyclic Peptides Using Molecular Dynamics Simulations**<br>
 Jovan Damjanovic, Jiayuan Miao, He Huang, Yu-Shan Lin<br>
@@ -433,11 +407,11 @@ Benchmark papers are curated in [Data, Representation & Analysis](#2-data-repres
 | Dataset | Description | Link |
 | --- | --- | --- |
 | CycPeptMPDB | Experimentally measured cyclic peptide membrane permeability. | [CycPeptMPDB](http://cycpeptmpdb.com) |
-| State of Peptides 2026 | Open reference dataset of 156 peptide and peptide-adjacent compounds with regulatory status, category, route, half-life, molecular weight, CAS, and PubChem/DrugBank/Wikidata cross-references (CSV/JSON, CC BY 4.0). | [State of Peptides 2026](https://peptahub.com/state-of-peptides-2026) |
+| State of Peptides 2026 | Open reference dataset of 156 peptide and peptide-adjacent compounds with regulatory status, category, route, half-life, molecular weight, CAS, and PubChem/DrugBank/Wikidata cross-references (CSV/JSON, CC BY 4.0). The CSV has no per-value citations; verify values against primary sources. | [State of Peptides 2026](https://peptahub.com/state-of-peptides-2026) |
 
 ### 0.3 Related Resources
 
-- [Klow Peptide Open Data](https://klow-peptide.com/en/pages/open-data/) brings together public resources from Klow Peptide, a third-party website that publishes multilingual articles and guides about peptides. Its open pharmacokinetics dataset covers 35 therapeutic and research peptides and is available as CSV and JSON under CC BY 4.0. It records reported elimination half-life and time to peak concentration where available, alongside species, administration route, evidence category, and source links. The maintainers list 14 entries for which they did not find published values. Before comparing values, consult the original paper or regulatory label to check whether the formulation, study population, and measurement conditions are comparable. The page also links to a PubMed citation verifier and an open-source unit conversion calculator. The verifier compares a supplied PMID and citation details with the PubMed record and flags uncertain matches for manual review. A matching record helps identify the publication; evaluating whether it supports a claim requires reading the source. The calculator's documentation describes the scope of its arithmetic and the assumptions behind its results. The tools and dataset are maintained by the site operator, and their public documentation is a starting point for reviewing the methods and sources.
+- [Peptide Pharmacokinetics Dataset](https://github.com/klow-peptide/peptide-pharmacokinetics-dataset) ([Zenodo](https://doi.org/10.5281/zenodo.23464099)): reported half-life and time to peak concentration for 35 therapeutic and research peptides, as CSV and JSON under CC BY 4.0. Rows with values give species, route, evidence level, source link and a source quote; 14 entries have no published value. Compiled by Klow Peptide, a website that [earns affiliate commissions](https://klow-peptide.com/en/pages/affiliate-disclosure/) and publishes peptide vendor recommendations and promo codes, so this listing is not an endorsement. Check values against the cited label or paper before use. The site's [open-data page](https://klow-peptide.com/en/pages/open-data/) also lists a PubMed citation verifier and a unit conversion calculator.
 - [RCSB PDB](https://www.rcsb.org): experimentally determined structures, including peptide complexes.
 - [HELM Web Editor](https://github.com/PistoiaHELM/HELMWebEditor): representations of chemically modified peptides and other complex polymers.
 
@@ -483,7 +457,7 @@ Zhai Silong, Tiantao Liu, Shaolong Lin, Dan Li, Huanxiang Liu, Xiaojun Yao and T
 
 **Unlocking novel therapies: cyclic peptide design for amyloidogenic targets through synergies of experiments, simulations, and machine learning**<br>
 Daria de Raffele and Ioana M. Ilie<br>
-[**2023**-11-7] >> [Chem. Commun.](https://doi.org/10.1039/D3CC04630C) • Cyclic/MD
+[**2024**-1-16] >> [Chem. Commun.](https://doi.org/10.1039/D3CC04630C) • Cyclic/MD
 
 **Target structure based computational design of cyclic peptides**<br>
 WANG Fanhao, LAI Luhua, ZHANG Changsheng<br>
@@ -491,7 +465,7 @@ WANG Fanhao, LAI Luhua, ZHANG Changsheng<br>
 
 **Design of Protein Segments and Peptides for Binding to Protein Targets**<br>
 Suchetana Gupta, Noora Azadvari, and Parisa Hosseinzadeh<br>
-[**2022**-1-1] >> [BioDesign Research](https://doi.org/10.34133/2022/9783197) • high
+[**2022**-4-15] >> [BioDesign Research](https://doi.org/10.34133/2022/9783197) • high
 
 
 ### 1.2 Structure & Interaction
@@ -507,11 +481,11 @@ Kai Ling, Shu Li, Zicong Zhang, Woong-Hee Shin and Daisuke Kihara<br>
 
 **A comprehensive review of protein-centric predictors for biomolecular interactions: from proteins to nucleic acids and beyond**<br>
 Pengzhen Jia, Fuhao Zhang, Chaojin Wu and Min Li<br>
-[**2024**-3-31] >> [BIB](https://doi.org/10.1093/bib/bbae162)
+[**2024**-5-12] >> [BIB](https://doi.org/10.1093/bib/bbae162)
 
 **Modelling peptide–protein complexes: docking, simulations and machine learning**<br>
 Arup Mondal, Liwei Chang and Alberto Perez<br>
-[**2022**-8-26] >> [QRB Discovery](https://doi.org/10.1017/qrd.2022.14) • Docking/MD
+[**2022**-9-19] >> [QRB Discovery](https://doi.org/10.1017/qrd.2022.14) • Docking/MD
 
 **Peptide-based inhibitors of protein-protein interactions: biophysical, structural and cellular consequences of introducing a constraint**<br>
 Hongshuang Wang, Robert S. Dawber, Peiyu Zhang, Martin Walko, Andrew J. Wilson and Xiaohui Wang<br>
@@ -560,7 +534,7 @@ Fangping Wan, Felix Wong, James J. Collins & Cesar de la Fuente-Nunez<br>
 
 **Recent Advances in Peptide Linkers of Antibody-Drug Conjugates**<br>
 Lu Yang, Jiahui Ma, Ben Liu, Yangbing Li, Yaping Ma, Hao Chen and Zhijian Han<br>
-[**2025**-9-2] >> [Journal of Medicinal Chemistry](https://doi.org/10.1021/acs.jmedchem.5c01500) • [paper-read](https://paper.molastra.org/reviews/2025/ADC-pep-link/)
+[**2025**-9-2] >> [Journal of Medicinal Chemistry](https://doi.org/10.1021/acs.jmedchem.5c01500) • [paper-read](https://paper.molastra.org/reviews/2025/ADC-pep-link/) • Bioconjugation
 
 <details>
 <summary>🔎 Abstract</summary>
@@ -571,7 +545,7 @@ Lu Yang, Jiahui Ma, Ben Liu, Yangbing Li, Yaping Ma, Hao Chen and Zhijian Han<br
 Jiahui Ma, Xuedan Wang, Yonghua Hu, Jianping Ma, Yaping Ma, Hao Chen and Zhijian Han<br>
 [**2025**-4-23] >> [J. Med. Chem.](https://doi.org/10.1021/acs.jmedchem.5c00007) • [paper-read](https://paper.molastra.org/reviews/2025/jmc-pdc/) • PDCs
 
-**Converting peptides into drugs  targeting intracellular  protein–protein interactions**<br>
+**Converting peptides into drugs targeting intracellular protein–protein interactions**<br>
 Grégoire J.B. Philippe, David J. Craik and Sónia T. Henriques<br>
 [**2021**-6-1] >> [Drug Discov Today](https://doi.org/10.1016/j.drudis.2021.01.022)
 
@@ -637,7 +611,7 @@ Aaron L. Feller, Kristine Deibler and Maxim Secor<br>
 <p>EnsembleEGNN encodes conformational ensembles with equivariant graph layers and set attention, improving cyclic peptide permeability prediction under random and chemical holdout splits.</p>
 </details>
 
-**Propedia v2.3: A novel  representation approach for the  peptide-protein interaction  database using graph-based  structural signatures**<br>
+**Propedia v2.3: A novel representation approach for the peptide-protein interaction database using graph-based structural signatures**<br>
 Pedro Martins, Diego Mariano, Frederico Chaves Carvalho, Luana Luiza Bastos, Lucas Moraes, Vivian Paixão and Raquel Cardoso de Melo-Minardi<br>
 [**2023**-2-16] >> [Front. Bioinform.](https://doi.org/10.3389/fbinf.2023.1103103) • [SI](https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2023.1103103/full#SM1) • [propedia](https://github.com/LBS-UFMG/propedia) • Graph
 
@@ -716,7 +690,7 @@ Vasanthanathan Poongavanam, Duc Duy Vo & Jan Kihlberg<br>
 
 **CycPeptMP: Enhancing Membrane Permeability Prediction of Cyclic Peptides with Multi-Level Molecular Features and Data Augmentation**<br>
 Jianan Li, Keisuke Yanagisawa, and Yutaka Akiyama<br>
-[**2024**-9-1] >> [BIB](https://doi.org/10.1093/bib/bbae417) • high • [CycPeptMPDB](http://cycpeptmpdb.com/) • [GitHub](https://github.com/akiyamalab/cycpeptmp) • Cyclic/[Akiyama Yutaka](https://scholar.google.com/citations?hl=en&user=eHAafMgAAAAJ)
+[**2024**-8-29] >> [BIB](https://doi.org/10.1093/bib/bbae417) • high • [CycPeptMPDB](http://cycpeptmpdb.com/) • [GitHub](https://github.com/akiyamalab/cycpeptmp) • Cyclic/[Akiyama Yutaka](https://scholar.google.com/citations?hl=en&user=eHAafMgAAAAJ)
 
 
 ### 3.3 Interaction & Binding
@@ -727,7 +701,7 @@ Wei-Hao Chen, Qi-Wen Wang, Zhi-Yi Li, Song-Yang Li, Chen Lin and Zhi-Liang Ji<br
 
 **Reusability report: Meta-learning for antigen-specific T cell receptor binder identification**<br>
 Fei He, Xianyu Wang and Dong Xu<br>
-[**2026**-5-6] >> [Nat Mach Intell](https://doi.org/10.1038/s42256-026-01236-6) • [GitHub](https://github.com/coffee19850519/PanPep_Reusability) • [paper-read](https://paper.molastra.org/journal/2026/202605/PanPep/)
+[**2026**-5-6] >> [Nat Mach Intell](https://doi.org/10.1038/s42256-026-01236-6) • [GitHub](https://github.com/coffee19850519/PanPep_Reusability) • [paper-read](https://paper.molastra.org/journal/2026/202605/PanPep/) • Immunology
 
 **An interaction-derived graph learning framework for scoring protein-peptide complexes**<br>
 Huanyu Tao, Xiaoyu Wang and Sheng-You Huang<br>
@@ -756,7 +730,7 @@ Xingyu Ouyang, Xinchun Ran, Han Xu, Runeem Al-Abssi, Yi-Lei Zhao, A. James Link 
 <p>这篇文章围绕 LassoPred 工具展开，解决了现有工具无法准确预测 套索肽（Lasso peptides, LaPs） 结构的挑战。套索肽以其 绳结状拓扑结构 和 异肽键 特性，使传统的结构预测工具（如 AlphaFold 和 ESMfold）难以处理。</p>
 </details>
 
-**Structure prediction of linear and cyclic peptides using  CABS-flex**<br>
+**Structure prediction of linear and cyclic peptides using CABS-flex**<br>
 Aleksandra Badaczewska-Dawid, Karol Wróblewski, Mateusz Kurcinski & Sebastian Kmiecik<br>
 [**2024**-2-1] >> [BIB](https://doi.org/10.1093/bib/bbae003) • Cyclic
 
@@ -767,17 +741,17 @@ Aleksandra Badaczewska-Dawid, Karol Wróblewski, Mateusz Kurcinski & Sebastian K
 Jingxuan Ge, Dejun Jiang, ..., Chang-Yu Hsieh, Tingjun Hou<br>
 [**2024**-6-19] >> [Cell Rep. Phys. Sci.](https://doi.org/10.1016/j.xcrp.2024.101980) • [zenodo](https://doi.org/10.5281/zenodo.8324920) • [ITN](https://github.com/gejingxuan/ITN) • [AF](https://deepmind.google/technologies/alphafold/)/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)
 
-**HighFold: accurately predicting structures of cyclic  peptides and complexes with head-to-tail and disulfide  bridge constraints**<br>
+**HighFold: accurately predicting structures of cyclic peptides and complexes with head-to-tail and disulfide bridge constraints**<br>
 Chenhao Zhang, Chengyun Zhang, Tianfeng Shang, Ning Zhu, Xinyi Wu, Hongliang Duan<br>
 [**2024**-5-5] >> [BIB](https://doi.org/10.1093/bib/bbae215) • [HighFold](https://github.com/hongliangduan/HighFold) • [Hongliang Duan](https://www.mpu.edu.mo/esca/en/duanhongliang.php)/Cyclic/[AF](https://deepmind.google/technologies/alphafold/)
 
 **Ranking Peptide Binders by Affinity with AlphaFold**<br>
 Liwei Chang and Alberto Perez<br>
-[**2022**-11-21] >> [Angew](https://doi.org/10.1002/anie.202213362) • [AF](https://deepmind.google/technologies/alphafold/)
+[**2023**-1-12] >> [Angew](https://doi.org/10.1002/anie.202213362) • [AF](https://deepmind.google/technologies/alphafold/)
 
-**Harnessing protein folding neural networks for  peptide–protein docking**<br>
+**Harnessing protein folding neural networks for peptide–protein docking**<br>
 Tomer Tsaban, Julia K. Varga, Orly Avraham, Ziv Ben-Aharon, Alisa Khramushin &  Ora Schueler-Furman<br>
-[**2021**-11-10] >> [NC](https://doi.org/10.1038/s41467-021-27838-9) • [GitHub](https://github.com/Furman-Lab/Peptide_docking_with_AF2_and_RosettAfold) • [AF](https://deepmind.google/technologies/alphafold/)/Docking
+[**2022**-1-10] >> [NC](https://doi.org/10.1038/s41467-021-27838-9) • [GitHub](https://github.com/Furman-Lab/Peptide_docking_with_AF2_and_RosettAfold) • [AF](https://deepmind.google/technologies/alphafold/)/Docking
 
 
 ### 4.3 Docking & Simulation
@@ -800,7 +774,7 @@ Han Gao, Feifei Guan, Boyu Luo, Dongdong Zhang, Wei Liu, Yuying Shen, Lingxi Fan
 [**2025**-10-15] >> [Nat Commun](https://doi.org/10.1038/s41467-025-64378-y) • high • [GitHub](https://github.com/hgao12345/DLFea4AMPGen) • [paper-read](https://paper.molastra.org/journal/2025/202510/DLFea4AMPGen/) • AMPs
 
 **Discovery of antimicrobial peptides with notable antibacterial potency by an LLM-based foundation model**<br>
-Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang<br>
+Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang, Zhenxing Wu, Xingcai Zhang, Jiameng Yu, Xujun Zhang, Tianyue Wang, Lirong Wen, Guangning Yan, Yafeng Deng, Hui Shi, Chang-Yu Hsieh, Zhihui Jiang and Tingjun Hou<br>
 [**2025**-3-7] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
 
 **Improving Inverse Folding for Peptide Design with Diversity-Regularized Direct Preference Optimization**<br>
@@ -818,6 +792,10 @@ Rahul Deb, Marcelo D. T. Torres, Ivo Kabelka, Jan Přibyl, Kateřina Dvořákov�
 <summary>🔎 Abstract</summary>
 <p>Molecular-dynamics-guided design produces membrane-spanning antimicrobial peptide nanopores, with experimental mechanism studies and efficacy in mouse infection models.</p>
 </details>
+
+**Unified modeling of 3D molecular generation via atomic interactions with PocketXMol**<br>
+Xingang Peng, Ruihan Guo, Fenglin Guo, Ziyi Wang, Jiayu Sun, Jiaqi Guan, Yinjun Jia, Yan Xu, Yanwen Huang, Muhan Zhang, Jian Peng, Xinquan Wang, Chuanhui Han, Zihua Wang and Jianzhu Ma<br>
+[**2026**-2-18] >> [Cell](https://doi.org/10.1016/j.cell.2026.01.003) • [GitHub](https://github.com/pengxingang/PocketXMol) • [paper-read](https://paper.molastra.org/journal/2026/202602/PocketXMol/) • Full-Atom/Docking/Cyclic/[Jianzhu Ma](https://scholar.google.com/citations?user=AATzYuAAAAAJ)
 
 **Structure-based design of macrocyclic peptides to generate functional antibodies against G protein-coupled receptors**<br>
 Marie-Edith Nepveu-Traversy, Malihe Hassanzadeh, Laurent Bruneau-Cossette, Élie Besserer-Offroy, Rebecca Brouillette, Sandra Morissette, Hassan Traboulsi, Karyn Kirby, Alexandre Murza, Jean-Michel Longpré, Billy Breton, Fernand-Pierre Gendron, Simon Gaudreau, Pierre-Luc Boudreault and Philippe Sarret<br>
@@ -857,9 +835,9 @@ Patrick Bryant and Arne Elofsson<br>
 Nathaniel R. Bennett, Brian Coventry, ..., David Baker<br>
 [**2023**-5-6] >> [NC](https://doi.org/10.1038/s41467-023-38328-5) • high • [GitHub](https://github.com/nrbennet/dl_binder_design) • [RosettaCommons](https://www.rosettacommons.org)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)
 
-**Denovo design of modular peptide-binding proteins by superhelical matching**<br>
+**De novo design of modular peptide-binding proteins by superhelical matching**<br>
 Kejia Wu, Hua Bai, ..., Emmanuel Derivery, Daniel Adriano Silva, David Baker<br>
-[**2023**-3-5] >> [Nature](https://doi.org/10.1038/s41586-023-05909-9) • high • [data](https://files.ipd.uw.edu/pub/2023_modular_peptide_binding_proteins/all_data_modular_peptide_binding_proteins.tar.gz) • [GitHub](https://github.com/tjs23/prot_pep_scan) • [David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)
+[**2023**-4-5] >> [Nature](https://doi.org/10.1038/s41586-023-05909-9) • high • [data](https://files.ipd.uw.edu/pub/2023_modular_peptide_binding_proteins/all_data_modular_peptide_binding_proteins.tar.gz) • [GitHub](https://github.com/tjs23/prot_pep_scan) • [David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)
 
 <details>
 <summary>🔎 Abstract</summary>
@@ -888,7 +866,7 @@ Sophia Tang, Yinuo Zhang and Pranam Chatterjee<br>
 </details>
 
 **UniMoMo: Unified generative modeling of 3D molecules for de novo binder design**<br>
-Kong, Xiangzhe, Zishen Zhang, Ziting Zhang, Rui Jiao, Jianzhu Ma, Kai Liu, Wenbing Huang and Yang Liu<br>
+Xiangzhe Kong, Zishen Zhang, Ziting Zhang, Rui Jiao, Jianzhu Ma, Wenbing Huang, Kai Liu and Yang Liu<br>
 [**2025**-10-6] >> [ICML 2025](https://proceedings.mlr.press/v267/kong25b.html) • [Preprint](https://doi.org/10.48550/arxiv.2503.19300) [Publication record](https://proceedings.mlr.press/v267/) • Yang Liu/Diffusion/Full-Atom
 
 **Generative latent diffusion language modeling yields anti-infective synthetic peptides**<br>
@@ -905,20 +883,20 @@ Jiahan Li, Tong Chen, Shitong Luo, Chaoran Cheng, Jiaqi Guan, Ruihan Guo, Sheng 
 
 **Target-Specific De Novo Peptide Binder Design with DiffPepBuilder**<br>
 Fanhao Wang, Yuzhe Wang, Laiyi Feng, Changsheng Zhang, and Luhua Lai<br>
-[**2024**-9-4] >> [JCIM](https://doi.org/10.1021/acs.jcim.4c00975) • high • [GitHub](https://github.com/YuzheWangPKU/DiffPepBuilder) • Diffusion/[Luhua Lai](https://scholar.google.com/citations?hl=en&user=8NJFCTYAAAAJ)/[ColabDesign](https://github.com/sokrypton/ColabDesign)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)/MD
+[**2024**-9-12] >> [JCIM](https://doi.org/10.1021/acs.jcim.4c00975) • high • [GitHub](https://github.com/YuzheWangPKU/DiffPepBuilder) • Diffusion/[Luhua Lai](https://scholar.google.com/citations?hl=en&user=8NJFCTYAAAAJ)/[ColabDesign](https://github.com/sokrypton/ColabDesign)/[ProteinMPNN](https://www.science.org/doi/10.1126/science.add2187)/MD
 
 <details>
 <summary>🔎 Abstract</summary>
 <p>Despite the exciting progress in target-specific de novo protein binder design, peptide binder design remains challenging due to the flexibility of peptide structures and the scarcity of protein-peptide complex structure data. In this study, we curated a large synthetic data set, referred to as PepPC-F, from the abundant protein−protein interface data and developed DiffPepBuilder, a de novo target-specific peptide binder generation method that utilizes an SE(3)-equivariant diffusion model trained on PepPC-F to codesign peptide sequences and structures. DiffPepBuilder also introduces disulfide bonds to stabilize the generated peptide structures. We tested DiffPepBuilder on 30 experimentally verified strong peptide binders with available protein−peptide complex structures. DiffPepBuilder was able to effectively recall the native structures and sequences of the peptide ligands and to generate novel peptide binders with improved binding free energy. We subsequently conducted de novo generation case studies on three targets. In both the regeneration test and case studies, DiffPepBuilder outperformed AfDesign and RFdiffusion coupled with ProteinMPNN, in terms of sequence and structure recall, interface quality, and structural diversity. Molecular dynamics simulations confirmed that the introduction of disulfide bonds enhanced the structural rigidity and binding performance of the generated peptides. As a general peptide binder de novo design tool, DiffPepBuilder can be used to design peptide binders for given protein targets with three-dimensional and binding site information.</p>
 </details>
 
+**PPFlow: Target-Aware Peptide Design with Torsional Flow Matching**<br>
+Haitao Lin, Odin Zhang, Huifeng Zhao, Dejun Jiang, Lirong Wu, Zicheng Liu, Yufei Huang and Stan Z. Li<br>
+[**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/lin24z.html) • [Preprint](https://doi.org/10.48550/arxiv.2403.07583) [Publication record](https://proceedings.mlr.press/v235/) • Stan Z. Li/Flow
+
 **Full-Atom Peptide Design Based on Multi-Modal Flow Matching**<br>
 Jiahan Li, Chaoran Cheng, Zuofan Wu, Ruihan Guo, Shitong Luo, Zhizhou Ren, Jian Peng, and Jianzhu Ma<br>
 [**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/li24o.html) • high • [GitHub](https://github.com/Ced3-han/PepFlowww) • [Preprint](https://doi.org/10.48550/arxiv.2406.00735) [Publication record](https://proceedings.mlr.press/v235/) • [Jianzhu Ma](https://scholar.google.com/citations?user=AATzYuAAAAAJ)/Flow
-
-**PPFlow: Target-Aware Peptide Design with Torsional Flow Matching**<br>
-Lin, Haitao, Odin Zhang, Huifeng Zhao, Dejun Jiang, Lirong Wu, Zicheng Liu, Yufei Huang and Stan Z. Li<br>
-[**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/lin24z.html) • [Preprint](https://doi.org/10.48550/arxiv.2403.07583) [Publication record](https://proceedings.mlr.press/v235/) • Stan Z. Li/Flow
 
 **Full-Atom Peptide Design with Geometric Latent Diffusion**<br>
 Xiangzhe Kong, Yinjun Jia, Wenbing Huang and Yang Liu<br>
@@ -945,9 +923,9 @@ Fanhao Wang, Tiantian Zhang, Jintao Zhu, Xiaoling Zhang, Changsheng Zhang and Lu
 <p>Cyclic peptides are promising therapeutic agents for challenging targets, especially protein–protein interactions. However, computationally designing cyclic peptide binders remains challenging. Here, we present CYC_BUILDER, a reinforcement learning-based framework that assembles peptide fragments and performs efficient cyclization via head-to-tail amide or disulfide bonds, which uses a Monte Carlo Tree Search to guide fragment selection, peptide growth, and structure refinement. We show that CYC_BUILDER was able to successfully regenerate native binding sequences and poses for known cyclic peptide–protein complexes. We have applied CYC_BUILDER to generate cyclic peptide binders for TNFα and found that the design results outperformed those from AfCycDesign and Anchor Extension in binding energy, structural diversity, and efficiency. We experimentally tested the activity of nine designed peptides, and four of them demonstrated potent binding and cellular activity. CYC_BUILDER offers a powerful tool for cyclic peptide discovery with broad applications in therapeutics and synthetic biology.</p>
 </details>
 
-**PepINVENT: Generative peptide design beyond the natural amino acids**<br>
+**PepINVENT: generative peptide design beyond natural amino acids**<br>
 Gökçe Geylan, Jon Paul Janet, Alessandro Tibo, Jiazhen He, Atanas Patronov, Mikhail Kabeshov, Florian David, Werngard Czechtizky, Ola Engkvist, Leonardo De Maria<br>
-[**2025**] >> [Chem. Sci.](https://doi.org/10.1039/d4sc07642g) • [GitHub](https://github.com/MolecularAI/PepINVENT/) • [paper-read](https://paper.molastra.org/journal/2025/202509/pepinvent/) • RL/[Molecular AI](https://github.com/molecularai)/AstraZeneca/Noncanonical
+[**2025**-4-16] >> [Chem. Sci.](https://doi.org/10.1039/d4sc07642g) • [GitHub](https://github.com/MolecularAI/PepINVENT/) • [paper-read](https://paper.molastra.org/journal/2025/202509/pepinvent/) • RL/[Molecular AI](https://github.com/molecularai)/AstraZeneca/Noncanonical
 
 **PepThink-R1: LLM for Interpretable Cyclic Peptide Optimization with CoT SFT and Reinforcement Learning**<br>
 Ruheng Wang, Hang Zhang, Trieu Nguyen, Shasha Feng, Hao-Wei Pang, Xiang Yu, Li Xiao and Peter Zhiping Zhang<br>
@@ -960,7 +938,7 @@ Ruheng Wang, Hang Zhang, Trieu Nguyen, Shasha Feng, Hao-Wei Pang, Xiang Yu, Li X
 
 **Reinforcement learning-driven exploration of peptide space: accelerating generation of drug-like peptides**<br>
 Qian Wang, Xiaotong Hu, Zhiqiang Wei, Hao Lu , Hao Liu<br>
-[**2024**-8-27] >> [BIB](https://doi.org/10.1093/bib/bbae444) • [MondTDSRL](https://github.com/p1acemker/MomdTDSRL.git) • RL/MD
+[**2024**-9-10] >> [BIB](https://doi.org/10.1093/bib/bbae444) • [MondTDSRL](https://github.com/p1acemker/MomdTDSRL.git) • RL/MD
 
 **HELM-GPT: de novo macrocyclic peptide design using generative pre-trained transformer**<br>
 Xiaopeng Xu,   Chencheng Xu, Wenjia He, Lesong Wei, Haoyang Li, Juexiao Zhou, Ruochi Zhang, Yu Wang, Yuanpeng Xiong, Xin Gao<br>
@@ -970,12 +948,12 @@ Xiaopeng Xu,   Chencheng Xu, Wenjia He, Lesong Wei, Haoyang Li, Juexiao Zhou, Ru
 ### 5.5 Classical & Fragment-Based
 
 **De Novo Design of Cyclic Peptide Binders Based on Fragment Docking and Assembling**<br>
-Zhang, Changsheng, Fanhao Wang, Tiantian Zhang, Yang Yang, Liying Wang, Xiaoling Zhang and Luhua Lai<br>
+Changsheng Zhang, Fanhao Wang, Tiantian Zhang, Yang Yang, Liying Wang, Xiaoling Zhang and Luhua Lai<br>
 [**2025**-4-14] >> [JCIM](https://doi.org/10.1021/acs.jcim.5c00088) • Cyclic/[Luhua Lai](https://scholar.google.com/citations?hl=en&user=8NJFCTYAAAAJ)/Docking
 
-**Anchor extension: a structure-guided approach to  design cyclic peptides targeting enzyme active sites**<br>
+**Anchor extension: a structure-guided approach to design cyclic peptides targeting enzyme active sites**<br>
 Parisa Hosseinzadeh, ..., David Baker<br>
-[**2021**-7-7] >> [NC](https://doi.org/10.1038/s41467-021-23609-8) • [Peptide_HDACBinders](https://github.com/ParisaH-Lab/publications.git) • [Tencent](https://cloud.tencent.com/developer/article/1880256) • Cyclic/[David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)/MD/Crystal
+[**2021**-6-7] >> [NC](https://doi.org/10.1038/s41467-021-23609-8) • [Peptide_HDACBinders](https://github.com/ParisaH-Lab/publications.git) • [Tencent](https://cloud.tencent.com/developer/article/1880256) • Cyclic/[David Baker](https://scholar.google.com/citations?hl=en&user=UKqIqRsAAAAJ)/MD/Crystal
 
 
 ## 6. Synthesis & Chemical Modification
@@ -1196,7 +1174,7 @@ Shenaz Allyjaun, Emily Dunbar, Steven W. Hardwick, Sarah Newell, Finn Holding, C
 
 **Prohormone cleavage prediction uncovers a non-incretin anti-obesity peptide**<br>
 Laetitia Coassolo, Niels B. Danneskiold-Samsøe, Quennie Nguyen, Amanda Wiggenhorn, Meng Zhao, David Cheng-Hao Wang, David Toomer, et al.<br>
-[**2025**-3-5] >> [Nature](https://doi.org/10.1038/s41586-025-08683-y)
+[**2025**-3-5] >> [Nature](https://doi.org/10.1038/s41586-025-08683-y) • Metabolism
 
 **A Computational Pipeline for Accurate Prioritization of Protein-Protein Binding Candidates in High-Throughput Protein Libraries**<br>
 Arup Mondal, Bhumika Singh, Roland H. Felkner, Anna De Falco, GVT Swapna, Gaetano T. Montelione, Monica J. Roth, and Alberto Perez<br>
@@ -1216,9 +1194,9 @@ Mikimasa Tanada, Minoru Tamiya, Atsushi Matsuo, Aya Chiyoda, Koji Takano, Toshiy
 
 ### 9.4 Protein Binders
 
-**BindCraft: one-shot design of functional protein binders**<br>
+**One-shot design of functional protein binders with BindCraft**<br>
 Martin Pacesa, Lennart Nickel, ..., Sergey Ovchinnikov, Bruno E. Correia<br>
-[**2025**-8-27] >> [Nature](https://doi.org/10.1038/s41586-025-09429-6) • high • [GitHub](https://github.com/martinpacesa/BindCraft) • [公众号](https://mp.weixin.qq.com/s/U4akBYhlFbOhHfJl2R2blg) / [paper-read](https://paper.molastra.org/journal/2025/202508/bindcraft/)
+[**2025**-8-27] >> [Nature](https://doi.org/10.1038/s41586-025-09429-6) • high • [GitHub](https://github.com/martinpacesa/BindCraft) • [公众号](https://mp.weixin.qq.com/s/U4akBYhlFbOhHfJl2R2blg) / [paper-read](https://paper.molastra.org/journal/2025/202508/bindcraft/) • [AF](https://deepmind.google/technologies/alphafold/)
 
 <details>
 <summary>🔎 Abstract</summary>

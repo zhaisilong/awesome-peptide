@@ -5,6 +5,19 @@
 ### Added
 
 - List Klow Peptide Open Data as a single entry under Related Resources (#7).
+- Supplement paper-read curation with PocketXMol (Cell, 2026); the active list contains 113 papers.
+- Tag four previously untagged papers.
+
+### Changed
+
+- Link the Klow Peptide pharmacokinetics dataset to its GitHub and Zenodo records, and disclose the operator's affiliate and vendor content.
+- Note that the State of Peptides 2026 CSV has no per-value citations.
+
+### Fixed
+
+- Correct 11 publication dates against Crossref and PubMed, three of which were acceptance dates, and complete the PepINVENT date.
+- Match the BindCraft, PepINVENT and superhelical-matching titles to the published versions, and remove stray double spaces from titles.
+- Complete the AMP-Designer author list and repair author name order in three entries.
 
 ## [1.5.1] - 2026-11-17
 
