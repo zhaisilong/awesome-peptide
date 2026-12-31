@@ -76,15 +76,6 @@ Farheen Badrealam Khan, Rwdah Mohamed Alameri, Yasir S Raouf, Damien Maurel, Nai
 <p>Endogenous LVV-haemorphin 7 modulates GLP-1 receptor signaling in cellular models, with functional assays and computational binding analysis supporting a peptide-dependent mechanism.</p>
 </details>
 
-**NMR-Guided Fragment Screening Identifies Privileged Noncanonical Amino Acids for mRNA Display**<br>
-Abdul J Castillo, Clark A Jones, Alba C Dutra, Chelsea A Makovsky, Sandeep Lohan, Bipasana Shakya, Sara H Walters, Brian Fuglestad, Matthew C T Hartman<br>
-[**2026**-9-28] >> [Chembiochem](https://doi.org/10.1002/cbic.70540) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42775911/) • NMR/Screening/Noncanonical/mRNA
-
-<details>
-<summary>🔎 Abstract</summary>
-<p>NMR-guided fragment screening identifies noncanonical tryptophan monomers for mRNA display and tests their translation compatibility and improved MDM2-binding enrichment.</p>
-</details>
-
 **Antimicrobial peptide databases: A detailed comparison and complementary features**<br>
 Erfan Zamani, Mohammadhossein Ghazizadeh-Ahsaei, Yasaman Mahmoodi, Faramarz Mehrnejad<br>
 [**2026**-9-25] >> [Peptides](https://doi.org/10.1016/j.peptides.2026.171523) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42790680/) • AMPs/Benchmark
@@ -101,6 +92,15 @@ Alzbeta Ressnerova, Ross C Wilson<br>
 <details>
 <summary>🔎 Abstract</summary>
 <p>Reviews peptide-mediated CRISPR delivery from cell culture to local and systemic in vivo applications, including clearance, endosomal escape and formulation barriers.</p>
+</details>
+
+**NMR-Guided Fragment Screening Identifies Privileged Noncanonical Amino Acids for mRNA Display**<br>
+Abdul J Castillo, Clark A Jones, Alba C Dutra, Chelsea A Makovsky, Sandeep Lohan, Bipasana Shakya, Sara H Walters, Brian Fuglestad, Matthew C T Hartman<br>
+[**2026**-9-23] >> [Chembiochem](https://doi.org/10.1002/cbic.70540) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42775911/) • NMR/Screening/Noncanonical/mRNA
+
+<details>
+<summary>🔎 Abstract</summary>
+<p>NMR-guided fragment screening identifies noncanonical tryptophan monomers for mRNA display and tests their translation compatibility and improved MDM2-binding enrichment.</p>
 </details>
 
 **Integrated abundance analysis and artificial intelligence-assisted screening reveal novel antihypertensive milk-derived tripeptides**<br>
@@ -253,7 +253,7 @@ Gökçe Geylan, Jon Paul Janet, Alessandro Tibo, Jiazhen He, Atanas Patronov, Mi
 
 **Discovery of antimicrobial peptides with notable antibacterial potency by an LLM-based foundation model**<br>
 Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang, Zhenxing Wu, Xingcai Zhang, Jiameng Yu, Xujun Zhang, Tianyue Wang, Lirong Wen, Guangning Yan, Yafeng Deng, Hui Shi, Chang-Yu Hsieh, Zhihui Jiang and Tingjun Hou<br>
-[**2025**-3-7] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
+[**2025**-3-5] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
 
 **Hotspot-Driven Peptide Design via Multi-Fragment Autoregressive Extension**<br>
 Jiahan Li, Tong Chen, Shitong Luo, Chaoran Cheng, Jiaqi Guan, Ruihan Guo, Sheng Wang, Ge Liu, Jian Peng, Jianzhu Ma<br>
@@ -453,7 +453,7 @@ Paulina Szymczak, Wojciech Zarzecki, Jiejing Wang, Yiqian Duan, Jun Wang, Luis P
 
 **Artificial intelligence in peptide-based drug design**<br>
 Zhai Silong, Tiantao Liu, Shaolong Lin, Dan Li, Huanxiang Liu, Xiaojun Yao and Tingjun Hou<br>
-[**2025**-2-1] >> [Drug Discovery Today](https://doi.org/10.1016/j.drudis.2025.104300) • [GitHub](https://github.com/zhaisilong/awesome-peptide) • [Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)
+[**2025**-1-20] >> [Drug Discovery Today](https://doi.org/10.1016/j.drudis.2025.104300) • [GitHub](https://github.com/zhaisilong/awesome-peptide) • [Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)
 
 **Unlocking novel therapies: cyclic peptide design for amyloidogenic targets through synergies of experiments, simulations, and machine learning**<br>
 Daria de Raffele and Ioana M. Ilie<br>
@@ -545,13 +545,13 @@ Lu Yang, Jiahui Ma, Ben Liu, Yangbing Li, Yaping Ma, Hao Chen and Zhijian Han<br
 Jiahui Ma, Xuedan Wang, Yonghua Hu, Jianping Ma, Yaping Ma, Hao Chen and Zhijian Han<br>
 [**2025**-4-23] >> [J. Med. Chem.](https://doi.org/10.1021/acs.jmedchem.5c00007) • [paper-read](https://paper.molastra.org/reviews/2025/jmc-pdc/) • PDCs
 
-**Converting peptides into drugs targeting intracellular protein–protein interactions**<br>
-Grégoire J.B. Philippe, David J. Craik and Sónia T. Henriques<br>
-[**2021**-6-1] >> [Drug Discov Today](https://doi.org/10.1016/j.drudis.2021.01.022)
-
 **Trends in peptide drug discovery**<br>
 Markus Muttenthaler, Glenn F. King, David J. Adams and Paul F. Alewood<br>
-[**2021**-4-1] >> [Nature Reviews Drug Discovery](https://doi.org/10.1038/s41573-020-00135-8) • high
+[**2021**-2-3] >> [Nature Reviews Drug Discovery](https://doi.org/10.1038/s41573-020-00135-8) • high
+
+**Converting peptides into drugs targeting intracellular protein–protein interactions**<br>
+Grégoire J.B. Philippe, David J. Craik and Sónia T. Henriques<br>
+[**2021**-1-29] >> [Drug Discov Today](https://doi.org/10.1016/j.drudis.2021.01.022)
 
 **A Global Review on Short Peptides: Frontiers and Perspectives**<br>
 Vasso Apostolopoulos, Joanna Bojarska, ...<br>
@@ -636,7 +636,7 @@ Jianan Li, Keisuke Yanagisawa, Masatake Sugita, Takuya Fujie, Masahito Ohue and 
 
 **Benchmarking AlphaFold2 on peptide structure prediction**<br>
 Eli Fritz McDonald, Taylor Jones, Lars Plate, Jens Meiler and Alican Gulsevin<br>
-[**2023**-1] >> [Structure](https://doi.org/10.1016/j.str.2022.11.012) • [Weixin](https://mp.weixin.qq.com/s/9mpyZXITVC6RBbNQmjJLcg) • [AF](https://deepmind.google/technologies/alphafold/)/Benchmark
+[**2022**-12-15] >> [Structure](https://doi.org/10.1016/j.str.2022.11.012) • [Weixin](https://mp.weixin.qq.com/s/9mpyZXITVC6RBbNQmjJLcg) • [AF](https://deepmind.google/technologies/alphafold/)/Benchmark
 
 **Comprehensive Evaluation of Fourteen Docking Programs on Protein–Peptide Complexes**<br>
 Gaoqi Weng, Junbo Gao, Zhe Wang, Ercheng Wang, Xueping Hu, Xiaojun Yao, Dongsheng Cao and Tingjun Hou<br>
@@ -703,6 +703,15 @@ Wei-Hao Chen, Qi-Wen Wang, Zhi-Yi Li, Song-Yang Li, Chen Lin and Zhi-Liang Ji<br
 Fei He, Xianyu Wang and Dong Xu<br>
 [**2026**-5-6] >> [Nat Mach Intell](https://doi.org/10.1038/s42256-026-01236-6) • [GitHub](https://github.com/coffee19850519/PanPep_Reusability) • [paper-read](https://paper.molastra.org/journal/2026/202605/PanPep/) • Immunology
 
+**Accurate Identification of Protein Binding Sites for All Drug Modalities Using ALLSites**<br>
+Minjie Mou, Mingkun Lu, Zhimeng Zhou, Yanlin Ren, Xinyuan Yu, Ziqi Pan, Yuan Zhou, Hao Yang, Lingyan Zheng, Shukai Gu, Yang Zhang, Wei Hu, Fengcheng Li, Haibin Dai and Feng Zhu<br>
+[**2025**-12-27] >> [Advanced Science](https://doi.org/10.1002/advs.202516530) • [GitHub](https://github.com/idrblab/ALLSites) • [paper-read](https://paper.molastra.org/journal/2026/202601/AllSites/) • PLM/ESM/Binding
+
+<details>
+<summary>🔎 Abstract</summary>
+<p>Proteins interact with diverse molecular modalities, yet the incomplete identification of their binding sites has left the proteome‐wide druggability largely underexplored. Although various computational methods have been developed for the prediction of protein binding sites, existing approaches are limited by their specificity to a single drug modality, dependence on high‐quality structural data, or insufficient predictive accuracy. Here, a unified sequence‐based framework, ALLSites, is constructed to identify proteome‐wide binding sites across all drug modalities. Leveraging ESM‐2 embeddings, ALLSites integrates a gated convolutional network with a transformer architecture to capture both global and local sequence features, effectively modeling residue interactions directly from sequence. This design bridges the gap between sequence‐based and structure‐based approaches, enabling ALLSites to achieve superior predictive performance across diverse drug modalities, including proteins, peptides, small molecules, carbohydrates, DNA, and RNA. It achieves state‐of‐the‐art performance among sequence‐based methods and matches the accuracy of the best structure‐based tools. By enabling accurate and structure‐free binding site prediction across all drug modalities, ALLSites is expected to expand the druggable proteome and provide a powerful resource for drug discovery.</p>
+</details>
+
 **An interaction-derived graph learning framework for scoring protein-peptide complexes**<br>
 Huanyu Tao, Xiaoyu Wang and Sheng-You Huang<br>
 [**2025**-10-23] >> [Nat Mach Intell](https://doi.org/10.1038/s42256-025-01136-1) • high • [paper-read](https://paper.molastra.org/journal/2025/202510/GraphPep/) • Graph
@@ -736,6 +745,15 @@ Aleksandra Badaczewska-Dawid, Karol Wróblewski, Mateusz Kurcinski & Sebastian K
 
 
 ### 4.2 Peptide-Protein Complexes
+
+**Accurate site-specific folding via conditional diffusion based on AlphaFold3**<br>
+Haocheng Tang and Junmei Wang<br>
+[**2025**-10-30] >> [Proc. Natl. Acad. Sci. U.S.A.](https://doi.org/10.1073/pnas.2521048122) • [GitHub](https://github.com/HaCTang/SiteAF3) • [paper-read](https://paper.molastra.org/journal/2025/202512/SiteAF3/) • [AF](https://deepmind.google/technologies/alphafold/)/Diffusion
+
+<details>
+<summary>🔎 Abstract</summary>
+<p>Accurate structure prediction of biomolecular complexes is crucial for understanding biological processes and enabling drug discovery. While AlphaFold3 represents a significant advancement, enhancing its accuracy for specific binding sites remains a challenge. We present SiteAF3, a method for accurate site-specific folding via conditional diffusion, built upon the AlphaFold3 framework. SiteAF3 refines the diffusion process by fixing the receptor structure and optionally incorporating binding pocket and hotspot residue information. Comprehensive evaluations on protein–small molecule, protein–peptide, and protein–nucleic acid datasets demonstrate that SiteAF3 consistently outperforms AlphaFold3, achieving higher accuracy in complex structure prediction especially for orphan proteins and allosteric ligands, with reduced computational cost. SiteAF3 offers a user-friendly plug-in compatible with AlphaFold3, providing a valuable tool for more accurate modeling of biomolecular interactions.</p>
+</details>
 
 **Deep-learning-based prediction framework for protein-peptide interactions with structure generation pipeline**<br>
 Jingxuan Ge, Dejun Jiang, ..., Chang-Yu Hsieh, Tingjun Hou<br>
@@ -775,7 +793,7 @@ Han Gao, Feifei Guan, Boyu Luo, Dongdong Zhang, Wei Liu, Yuying Shen, Lingxi Fan
 
 **Discovery of antimicrobial peptides with notable antibacterial potency by an LLM-based foundation model**<br>
 Jike Wang, Jianwen Feng, Yu Kang, Peichen Pan, Jingxuan Ge, Yan Wang, Mingyang Wang, Zhenxing Wu, Xingcai Zhang, Jiameng Yu, Xujun Zhang, Tianyue Wang, Lirong Wen, Guangning Yan, Yafeng Deng, Hui Shi, Chang-Yu Hsieh, Zhihui Jiang and Tingjun Hou<br>
-[**2025**-3-7] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
+[**2025**-3-5] >> [Science Advances](https://doi.org/10.1126/sciadv.ads8932) • high • [GitHub](https://github.com/jkwang93/AMP-designer) • [公众号](https://mp.weixin.qq.com/s/BWuRo2A3ehLlhi2Eq2-Qhw) • AMPs/[Tingjun Hou](https://scholar.google.com/citations?hl=en&user=vHW2kqUAAAAJ)/GPT/[Chang-Yu Hsieh](https://scholar.google.com/citations?user=K-AjhSgAAAAJ)
 
 **Improving Inverse Folding for Peptide Design with Diversity-Regularized Direct Preference Optimization**<br>
 Ryan Park, Darren J. Hsu, C. Brian Roland, Chen Tessler, Maria Korshunova, Shie Mannor, Olivia Viessmann, Bruno Trentini<br>
@@ -890,13 +908,13 @@ Fanhao Wang, Yuzhe Wang, Laiyi Feng, Changsheng Zhang, and Luhua Lai<br>
 <p>Despite the exciting progress in target-specific de novo protein binder design, peptide binder design remains challenging due to the flexibility of peptide structures and the scarcity of protein-peptide complex structure data. In this study, we curated a large synthetic data set, referred to as PepPC-F, from the abundant protein−protein interface data and developed DiffPepBuilder, a de novo target-specific peptide binder generation method that utilizes an SE(3)-equivariant diffusion model trained on PepPC-F to codesign peptide sequences and structures. DiffPepBuilder also introduces disulfide bonds to stabilize the generated peptide structures. We tested DiffPepBuilder on 30 experimentally verified strong peptide binders with available protein−peptide complex structures. DiffPepBuilder was able to effectively recall the native structures and sequences of the peptide ligands and to generate novel peptide binders with improved binding free energy. We subsequently conducted de novo generation case studies on three targets. In both the regeneration test and case studies, DiffPepBuilder outperformed AfDesign and RFdiffusion coupled with ProteinMPNN, in terms of sequence and structure recall, interface quality, and structural diversity. Molecular dynamics simulations confirmed that the introduction of disulfide bonds enhanced the structural rigidity and binding performance of the generated peptides. As a general peptide binder de novo design tool, DiffPepBuilder can be used to design peptide binders for given protein targets with three-dimensional and binding site information.</p>
 </details>
 
-**PPFlow: Target-Aware Peptide Design with Torsional Flow Matching**<br>
-Haitao Lin, Odin Zhang, Huifeng Zhao, Dejun Jiang, Lirong Wu, Zicheng Liu, Yufei Huang and Stan Z. Li<br>
-[**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/lin24z.html) • [Preprint](https://doi.org/10.48550/arxiv.2403.07583) [Publication record](https://proceedings.mlr.press/v235/) • Stan Z. Li/Flow
-
 **Full-Atom Peptide Design Based on Multi-Modal Flow Matching**<br>
 Jiahan Li, Chaoran Cheng, Zuofan Wu, Ruihan Guo, Shitong Luo, Zhizhou Ren, Jian Peng, and Jianzhu Ma<br>
 [**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/li24o.html) • high • [GitHub](https://github.com/Ced3-han/PepFlowww) • [Preprint](https://doi.org/10.48550/arxiv.2406.00735) [Publication record](https://proceedings.mlr.press/v235/) • [Jianzhu Ma](https://scholar.google.com/citations?user=AATzYuAAAAAJ)/Flow
+
+**PPFlow: Target-Aware Peptide Design with Torsional Flow Matching**<br>
+Haitao Lin, Odin Zhang, Huifeng Zhao, Dejun Jiang, Lirong Wu, Zicheng Liu, Yufei Huang and Stan Z. Li<br>
+[**2024**-7-8] >> [ICML 2024](https://proceedings.mlr.press/v235/lin24z.html) • [Preprint](https://doi.org/10.48550/arxiv.2403.07583) [Publication record](https://proceedings.mlr.press/v235/) • Stan Z. Li/Flow
 
 **Full-Atom Peptide Design with Geometric Latent Diffusion**<br>
 Xiangzhe Kong, Yinjun Jia, Wenbing Huang and Yang Liu<br>
@@ -1147,7 +1165,7 @@ Liu Yang, Suqi Cao, Lei Liu, Ruixin Zhu and Dingfeng Wu<br>
 
 **NMR-Guided Fragment Screening Identifies Privileged Noncanonical Amino Acids for mRNA Display**<br>
 Abdul J Castillo, Clark A Jones, Alba C Dutra, Chelsea A Makovsky, Sandeep Lohan, Bipasana Shakya, Sara H Walters, Brian Fuglestad, Matthew C T Hartman<br>
-[**2026**-9-28] >> [Chembiochem](https://doi.org/10.1002/cbic.70540) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42775911/) • NMR/Screening/Noncanonical/mRNA
+[**2026**-9-23] >> [Chembiochem](https://doi.org/10.1002/cbic.70540) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/42775911/) • NMR/Screening/Noncanonical/mRNA
 
 <details>
 <summary>🔎 Abstract</summary>

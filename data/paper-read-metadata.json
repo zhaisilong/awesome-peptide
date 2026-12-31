@@ -12,6 +12,17 @@
       "retrieved_at": "2026-10-03T10:48:01+00:00",
       "source": "https://api.crossref.org/works/10.1002/advs.202506332"
     },
+    "10.1002/advs.202516530": {
+      "metadata": {
+        "abstract": "Proteins interact with diverse molecular modalities, yet the incomplete identification of their binding sites has left the proteome‐wide druggability largely underexplored. Although various computational methods have been developed for the prediction of protein binding sites, existing approaches are limited by their specificity to a single drug modality, dependence on high‐quality structural data, or insufficient predictive accuracy. Here, a unified sequence‐based framework, ALLSites, is constructed to identify proteome‐wide binding sites across all drug modalities. Leveraging ESM‐2 embeddings, ALLSites integrates a gated convolutional network with a transformer architecture to capture both global and local sequence features, effectively modeling residue interactions directly from sequence. This design bridges the gap between sequence‐based and structure‐based approaches, enabling ALLSites to achieve superior predictive performance across diverse drug modalities, including proteins, peptides, small molecules, carbohydrates, DNA, and RNA. It achieves state‐of‐the‐art performance among sequence‐based methods and matches the accuracy of the best structure‐based tools. By enabling accurate and structure‐free binding site prediction across all drug modalities, ALLSites is expected to expand the druggable proteome and provide a powerful resource for drug discovery.",
+        "authors": "Minjie Mou, Mingkun Lu, Zhimeng Zhou, Yanlin Ren, Xinyuan Yu, Ziqi Pan, Yuan Zhou, Hao Yang, Lingyan Zheng, Shukai Gu, Yang Zhang, Wei Hu, Fengcheng Li, Haibin Dai and Feng Zhu",
+        "publications": "[Advanced Science](https://doi.org/10.1002/advs.202516530)",
+        "publish_date": "2025-12-27",
+        "title": "Accurate Identification of Protein Binding Sites for All Drug Modalities Using ALLSites"
+      },
+      "retrieved_at": "2026-12-31T04:35:14+00:00",
+      "source": "https://api.crossref.org/works/10.1002/advs.202516530"
+    },
     "10.1016/j.celbio.2025.100183": {
       "metadata": {
         "abstract": "",
@@ -312,6 +323,17 @@
       },
       "retrieved_at": "2026-10-03T10:48:03+00:00",
       "source": "https://api.crossref.org/works/10.1039/d6cc00583g"
+    },
+    "10.1073/pnas.2521048122": {
+      "metadata": {
+        "abstract": "Accurate structure prediction of biomolecular complexes is crucial for understanding biological processes and enabling drug discovery. While AlphaFold3 represents a significant advancement, enhancing its accuracy for specific binding sites remains a challenge. We present SiteAF3, a method for accurate site-specific folding via conditional diffusion, built upon the AlphaFold3 framework. SiteAF3 refines the diffusion process by fixing the receptor structure and optionally incorporating binding pocket and hotspot residue information. Comprehensive evaluations on protein–small molecule, protein–peptide, and protein–nucleic acid datasets demonstrate that SiteAF3 consistently outperforms AlphaFold3, achieving higher accuracy in complex structure prediction especially for orphan proteins and allosteric ligands, with reduced computational cost. SiteAF3 offers a user-friendly plug-in compatible with AlphaFold3, providing a valuable tool for more accurate modeling of biomolecular interactions.",
+        "authors": "Haocheng Tang and Junmei Wang",
+        "publications": "[Proc. Natl. Acad. Sci. U.S.A.](https://doi.org/10.1073/pnas.2521048122)",
+        "publish_date": "2025-10-30",
+        "title": "Accurate site-specific folding via conditional diffusion based on AlphaFold3"
+      },
+      "retrieved_at": "2026-12-31T04:35:14+00:00",
+      "source": "https://api.crossref.org/works/10.1073/pnas.2521048122"
     },
     "10.1093/bib/bbae714": {
       "metadata": {
